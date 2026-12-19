@@ -8,7 +8,11 @@
 
 **[Последняя версия — TsypKod.exe](https://github.com/Slider007/tsypkod/releases/latest/download/TsypKod.exe)** (Windows 10 и 11)
 
-Все версии с датами и описанием изменений — в разделе [Releases](https://github.com/Slider007/tsypkod/releases). Версии с пометкой Pre-release — бета.
+Все версии с датами и описанием изменений — в выпусках, один и тот же файл в двух местах:
+- GitHub: https://github.com/Slider007/tsypkod/releases
+- SourceCraft (Яндекс, всегда доступен в России): https://sourcecraft.dev/slider007/tsypkod/releases
+
+Версии с пометкой Pre-release — бета.
 
 ## Как проверить файл
 
@@ -22,4 +26,4 @@ Get-FileHash .\TsypKod.exe -Algorithm SHA256
 
 ## Что здесь
 
-Этот репозиторий — только для выпусков программы. Исходный код закрыт. Вопросы и сообщения об ошибках — через сайт или [Issues](https://github.com/Slider007/tsypkod/issues).
+Этот репозиторий — только для выпусков программы. Исходный код закрыт. Вопросы и сообщения об ошибках — через сайт или Issues на GitHub.
