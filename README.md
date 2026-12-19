@@ -2,7 +2,7 @@
 
 Программа для маркировки «Честного знака» у продавцов Ozon: заказ кодов, печать этикеток, ввод в оборот, отгрузки FBO и FBS — в одной программе для Windows.
 
-**Сайт:** https://d5dj6ipf9if5pk80k6v5.pzzsjmlr.apigw.yandexcloud.net/ · **Демо в браузере:** https://d5dj6ipf9if5pk80k6v5.pzzsjmlr.apigw.yandexcloud.net/demo/
+**Сайт:** https://tsypkod.pryanyceh.ru/ · **Демо в браузере:** https://tsypkod.pryanyceh.ru/demo/
 
 ## Скачать
 
